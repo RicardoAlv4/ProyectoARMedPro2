@@ -2,7 +2,6 @@
 //  ContentView.swift
 //  ProyectoARMedPro2
 //
-//  TODO EN ESTE ARCHIVO
 //
 
 import SwiftUI
